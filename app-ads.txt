@@ -1,6 +1,7 @@
 facebook.com, 1883940355011011, DIRECT, c3e20eee3f780d68
 # CAS.ai Updated Nov 30, 2026
 OwnerDomain=cas.ai
+cas.ai, d0220ad3-1e24-4f53-96dd-6a6c562da76c, DIRECT
 cas.ai, 922e6092, DIRECT
 #=== GoogleAds Nov 30, 2026
 google.com, pub-1022958838828668, DIRECT, f08c47fec0942fa0
