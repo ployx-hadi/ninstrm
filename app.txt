@@ -1,7 +1,7 @@
 [
     {
         "id": "1",
-        "ads_data": "{\"sdk_key\":\"on\",\"banner_ad_id\":\"on\",\"inter_ad_id\":\"on\",\"native_ad_id\":\"11\"}",
+        "ads_data": "{\"sdk_key\":\"on\",\"banner_ad_id\":\"on\",\"inter_ad_id\":\"on\",\"native_ad_id\":\"\"}",
         "download_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "web_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "app_version": "0",
