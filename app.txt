@@ -5,7 +5,7 @@
         "download_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "web_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "app_version": "0",
-        "message": "Click to give 5 Star Reviews \ud83c\udf1f ",
+        "message": "Click to give 5 Star Review \ud83c\udf1f ",
         "message_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "share_message": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "bottom_visible": "no",
